@@ -7,7 +7,13 @@ authors = [
     { name = "Fahim-Prodhan", email = "prodhan15-4809@diu.edu.bd" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "fastapi[standard]>=0.168.3",
+    "psycopg[binary]>=3.3.10",
+    "pwdlib[argon2]>=0.4.2",
+    "pydantic-settings>=2.16.4",
+    "sqlalchemy>=2.1.10",
+]
 
 [project.scripts]
 fastapi-learning = "fastapi_learning:main"

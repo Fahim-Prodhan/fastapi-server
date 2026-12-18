@@ -1,0 +1,17 @@
+[project]
+name = "fastapi-learning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Fahim-Prodhan", email = "prodhan15-4809@diu.edu.bd" }
+]
+requires-python = ">=3.15"
+dependencies = []
+
+[project.scripts]
+fastapi-learning = "fastapi_learning:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
